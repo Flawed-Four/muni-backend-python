@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables dan rahasia
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build dan packaging
+/build/
+/dist/
+*.egg-info/
+
+# Test dan coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Cache type checker dan linter
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# Database lokal dan log
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor dan OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
